@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Profile | JHME Enterprise</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="lang-switch.js" defer></script>
+  <script src="scroll-effects.js" defer></script>
+</head>
+<body>
+
+<header style="background-image: url('header_banner.jpg');">
+  <h1>Company Profile</h1>
+</header>
+
+<nav>
+  <div class="logo">JHME Enterprise</div>
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="company_profile_en.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="language-switcher">
+    <a href="company_profile_ja.html" lang="ja">JP</a> |
+    <a href="company_profile_en.html" lang="en">EN</a> |
+    <a href="company_profile_tl.html" lang="tl">TL</a>
+  </div>
+</nav>
+
+<main class="container">
+  <section class="section fade-in">
+    <h2>Company Overview</h2>
+    <p>
+      JHME Enterprise Inc. is a Japan-based company engaged in a wide range of business domains such as fashion accessories, daily goods, imports/exports, secondhand trading, and outsourcing.
+      We specialize in cross-border e-commerce and trade with Southeast Asia, delivering quality and trusted services to global customers.
+    </p>
+  </section>
+
+  <section class="section fade-in">
+    <h2>Our Philosophy</h2>
+    <p>
+      With the mission "Delivering trusted products to global customers," we aim to provide value across cultures.
+      We pursue customer satisfaction and strive to be a sustainable and growing company alongside society.
+    </p>
+  </section>
+
+  <section class="section fade-in" id="contact">
+    <h2>Contact Us</h2>
+    <form name="contact-en" method="POST" data-netlify="true">
+      <label for="name">Your Name:</label><br/>
+      <input id="name" name="name" type="text" required /><br/><br/>
+      <label for="email">Email Address:</label><br/>
+      <input id="email" name="email" type="email" required /><br/><br/>
+      <label for="message">Message:</label><br/>
+      <textarea id="message" name="message" rows="5" required></textarea><br/><br/>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  © 2025 JHME Enterprise Inc. All rights reserved.
+</footer>
+
+</body>
+</html>

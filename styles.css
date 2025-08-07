@@ -1,0 +1,20 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Noto+Sans+JP:wght@400;700&display=swap');
+body { font-family: 'Noto Sans JP', 'Inter', sans-serif; margin: 0; padding: 0; color: #1e2a38; background: #fff; }
+nav { background-color: #1e2a38; padding: 1rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+nav .logo { color: #fff; font-weight: bold; font-size: 1.1rem; }
+nav .menu a { color: #fff; text-decoration: none; margin-left: 1rem; font-size: 0.95rem; }
+.language-switcher { font-size: 0.85rem; color: white; margin-left: 1rem; }
+header { height: 480px; background-size: cover; background-position: center; display: flex; justify-content: center; align-items: center; position: relative; color: white; }
+header::after { content: ""; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.4); }
+header h1 { position: relative; z-index: 1; font-size: 2.5rem; text-shadow: 0 2px 6px rgba(0,0,0,0.6); }
+.container { max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+.section { margin-bottom: 3rem; }
+footer { background: #f4f4f4; text-align: center; font-size: 0.85rem; padding: 1.5rem 0; color: #555; }
+.fade-in { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-in-out; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+@media (max-width: 768px) {
+  nav { flex-direction: column; align-items: flex-start; }
+  nav .menu { display: flex; flex-direction: column; width: 100%; margin-top: 0.5rem; }
+  nav .menu a { margin: 0.5rem 0; }
+}

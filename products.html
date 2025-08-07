@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>商品紹介 | JHME Enterprise</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="lang-switch.js" defer></script>
+  <script src="scroll-effects.js" defer></script>
+</head>
+<body>
+
+<header style="background-image: url('header_banner.jpg');">
+  <h1>商品紹介</h1>
+</header>
+
+<nav>
+  <div class="logo">JHME Enterprise</div>
+  <div class="menu">
+    <a href="index.html">トップ</a>
+    <a href="company_profile_ja.html">会社概要</a>
+    <a href="products.html">商品紹介</a>
+    <a href="#contact">お問い合わせ</a>
+  </div>
+  <div class="language-switcher">
+    <a href="company_profile_ja.html" lang="ja">JP</a> |
+    <a href="company_profile_en.html" lang="en">EN</a> |
+    <a href="company_profile_tl.html" lang="tl">TL</a>
+  </div>
+</nav>
+
+<main class="container">
+  <section class="section fade-in">
+    <h2>主な取り扱い商品</h2>
+    <ul>
+      <li>レディース・メンズ ファッション雑貨</li>
+      <li>家庭用日用品（収納・清掃・キッチンなど）</li>
+      <li>中古家電・生活用品（リユース）</li>
+      <li>美容・健康関連商品</li>
+      <li>OEM・ノベルティグッズ</li>
+    </ul>
+  </section>
+
+  <section class="section fade-in">
+    <h2>取り扱いブランド（一部）</h2>
+    <p>国内外から厳選したブランド商品を取り扱っており、信頼性と品質を保証します。</p>
+    <ul>
+      <li>日本製ノンブランド商品</li>
+      <li>フィリピン向け人気商材</li>
+      <li>自社OEMアイテム</li>
+    </ul>
+  </section>
+
+  <section class="section fade-in">
+    <h2>仕入れ・卸販売をご希望の方へ</h2>
+    <p>法人様・個人事業主様向けに、卸売や定期供給のご相談も承っております。お気軽にお問い合わせください。</p>
+  </section>
+
+  <section class="section fade-in" id="contact">
+    <h2>お問い合わせ</h2>
+    <form name="contact-products" method="POST" data-netlify="true">
+      <label for="name">お名前：</label><br/>
+      <input id="name" name="name" type="text" required /><br/><br/>
+      <label for="email">メールアドレス：</label><br/>
+      <input id="email" name="email" type="email" required /><br/><br/>
+      <label for="message">お問い合わせ内容：</label><br/>
+      <textarea id="message" name="message" rows="5" required></textarea><br/><br/>
+      <button type="submit">送信する</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  © 2025 JHME Enterprise Inc. All rights reserved.
+</footer>
+
+</body>
+</html>
